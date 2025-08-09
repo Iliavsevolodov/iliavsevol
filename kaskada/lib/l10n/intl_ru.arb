@@ -1,0 +1,40 @@
+{
+  "app_title": "KASKADA",
+  "tab_tasks": "Задачи",
+  "tab_goals": "Цели",
+  "tab_notes": "Заметки",
+  "tab_crm": "CRM",
+  "tab_profile": "Профиль",
+
+  "action_create": "Создать",
+  "action_save": "Сохранить",
+  "action_cancel": "Отмена",
+  "action_delete": "Удалить",
+  "action_restore": "Восстановить",
+  "action_permanently_delete": "Удалить навсегда",
+  "action_pay": "Оплатить",
+
+  "empty_tasks": "Пока нет задач",
+  "empty_goals": "Пока нет целей",
+  "empty_notes": "Пока нет заметок",
+  "empty_contacts": "Пока нет контактов",
+  "empty_trash": "Корзина пуста",
+
+  "onboarding_title_1": "Расти в MLM с фокусом",
+  "onboarding_sub_1": "Задачи, цели, заметки и клиенты — в одном приложении.",
+  "onboarding_title_2": "Быстро и единообразно",
+  "onboarding_sub_2": "2–3 клика до действия по единым паттернам.",
+  "onboarding_title_3": "Локально и приватно",
+  "onboarding_sub_3": "Данные только на устройстве, шифрованно.",
+
+  "subscription_title": "Подписка",
+  "subscription_status_free": "Free",
+  "subscription_status_pro": "Pro",
+  "subscription_benefits": "Безлимитные задачи и CRM, напоминания и др.",
+  "subscription_price_ru": "499₽/мес",
+  "subscription_price_en": "$9.99/мес",
+  "subscription_pay_cta": "Перейти на Pro",
+
+  "trash_title": "Корзина",
+  "ttl_hours_left": "Осталось {hours} ч"
+}
